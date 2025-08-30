@@ -1,0 +1,774 @@
+
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电脑硬件挑选指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a8a',
+                        secondary: '#3b82f6',
+                        neutral: '#f3f4f6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .section-fade {
+                transition: transform 0.3s ease, opacity 0.3s ease;
+            }
+            .section-fade:hover {
+                transform: translateY(-5px);
+                opacity: 0.95;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 顶部导航 -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-900 mb-4 md:mb-0">
+                <i class="fa fa-microchip mr-2 text-blue-600"></i>电脑硬件挑选指南
+            </h1>
+            <nav class="w-full md:w-auto">
+                <ul class="flex flex-wrap justify-center gap-2 md:gap-4">
+                    <li><a href="#processor-section" class="px-3 py-2 rounded-md bg-gray-100 text-gray-800 hover:bg-gray-200 transition">处理器</a></li>
+                    <li><a href="#motherboard-section" class="px-3 py-2 rounded-md bg-gray-100 text-gray-800 hover:bg-gray-200 transition">主板</a></li>
+                    <li><a href="#memory-storage-section" class="px-3 py-2 rounded-md bg-gray-100 text-gray-800 hover:bg-gray-200 transition">内存存储</a></li>
+                    <li><a href="#graphics-card-section" class="px-3 py-2 rounded-md bg-gray-100 text-gray-800 hover:bg-gray-200 transition">显卡</a></li>
+                    <li><a href="#power-cooling-case-section" class="px-3 py-2 rounded-md bg-gray-100 text-gray-800 hover:bg-gray-200 transition">电源散热机箱</a></li>
+                    <li><a href="#complete-builds-section" class="px-3 py-2 rounded-md bg-gray-100 text-gray-800 hover:bg-gray-200 transition">整机配置</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- 处理器板块 -->
+        <section id="processor-section" class="bg-white rounded-xl shadow-sm overflow-hidden mb-8 section-fade">
+            <!-- 板块标题 -->
+            <div class="bg-gray-900 text-white p-6">
+                <h2 class="text-2xl font-bold flex items-center">
+                    <i class="fa fa-microchip mr-3"></i>处理器挑选指南
+                </h2>
+            </div>
+            
+            <!-- 板块内容 -->
+            <div class="p-6 md:p-8">
+                <div class="prose max-w-none text-gray-700">
+                    <p class="text-lg mb-6">处理器是电脑的"大脑"，负责处理各种计算任务。选择合适的处理器需要考虑性能需求、预算和配套硬件。</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">一、处理器等级划分</h3>
+                    
+                    <div class="overflow-x-auto my-6">
+                        <table class="min-w-full border border-gray-200 spec-table">
+                            <thead>
+                                <tr class="bg-gray-50">
+                                    <th class="py-3 px-4 border-b text-left font-semibold">等级</th>
+                                    <th class="py-3 px-4 border-b text-left font-semibold">Intel</th>
+                                    <th class="py-3 px-4 border-b text-left font-semibold">AMD</th>
+                                    <th class="py-3 px-4 border-b text-left font-semibold">适用场景</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="py-3 px-4 border-b font-medium">高端</td>
+                                    <td class="py-3 px-4 border-b">i7、i9（如14700K、14900K）</td>
+                                    <td class="py-3 px-4 border-b">锐龙7、9（如7800X3D、7950X）</td>
+                                    <td class="py-3 px-4 border-b">3A大作、专业设计、AI计算、多任务处理</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b font-medium">主流</td>
+                                    <td class="py-3 px-4 border-b">i5（如14400F、13600K）</td>
+                                    <td class="py-3 px-4 border-b">锐龙5 600以上（如9600）</td>
+                                    <td class="py-3 px-4 border-b">主流游戏、日常使用、性价比之选</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b font-medium">中端</td>
+                                    <td class="py-3 px-4 border-b">低于600的i5（如14400f，13490f，12500）</td>
+                                    <td class="py-3 px-4 border-b">r5（低于600如5500，7500）</td>
+                                    <td class="py-3 px-4 border-b">网络游戏、社交娱乐、备用电脑、办公多开</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b font-medium">入门级</td>
+                                    <td class="py-3 px-4 border-b">酷睿i3</td>
+                                    <td class="py-3 px-4 border-b">AMD r3</td>
+                                    <td class="py-3 px-4 border-b">基础通讯、简单应用、预算有限、小型游戏</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-4">二、处理器具体选择</h3>
+                    
+                    <div class="space-y-8 my-6">
+                        <!-- 核显u -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">1. 核显办公</h4>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">核显办公（Intel不带f的都有核显，AMD则是带g的）</p>
+                                    <p>intel推荐： i3 13100，i5 13400，i5 14600，i7 14700，ultra7 265，ultra9 285</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：省钱低功耗，适合追剧和办公，避雷13490贵300核显一样就比400多0.几ghz</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">性能优先（AMD核显强）</p>
+                                    <p>推荐：r5 5500g，r5 5600g r5 5700g r7 8600g r7 7800g</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：核显性能强，单核性能强，超大缓存</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 网游推荐 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">2. 网游推荐（实时处理数据量大且复杂，需要更好的频率和大缓存）</h4>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">大缓存AMD（打瓦叫妈妈比较吃香，打洲也可以）</p>
+                                    <p>推荐：任何一个带X3d后缀的AMD处理器（x3d为大缓存的意思）</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：秒杀Intel同级</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">单核频率（原神一类二游）</p>
+                                    <p>推荐：5600x，7500f，9600x，7700x，9700x，5950x，5800x，7800x，7950x，9800x，9950x</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：频率高虽然核心少但是全大核</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">手游多开</p>
+                                    <p>推荐：e5 2666v3，e5 2676v3，e5 2686v3,e5 2696v3 （后缀v4也行）</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：手游不吃性能只吃核心数量而这些u就只有核心多的优点，还有这些cpu单价不会超500小心奸商</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">酷睿专场</p>
+                                    <p>推荐：i5 13400f，i5 14400f ，i5 12600f，i5 14600kf</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：低预算网游，14600kf网游性能接近9600x价格1000左右，网游还是AMD</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 3A大作，ai生产力 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">3. 3A大作与AI生产力</h4>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">酷睿，锐龙旗舰</p>
+                                    <p>推荐：i7 14700kf、ultra7 265k、14600kf，r5 9600x，r7 7700x，r9 7900x，r9 7950x，r9 9950x</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：3a不吃cpu不过配高端显卡得要好u，14600万金油，这些都在1000以上，1000以下无脑14400f</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">高端生产力（不含服务器级cpu）</p>
+                                    <p>推荐：ultra5 245f，ultra7 265k，ultra9 285k</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：核心多，频率高配一张5090轻松本地部署deepseek</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">工作站cpu</p>
+                                    <p>无脑选12代以上的i9+ks后缀的u</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：高性能，要专业主板</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-4">三、其他关键配置解析</h3>
+                    <ul class="list-disc pl-6 space-y-2 my-4">
+                        <li><span class="font-medium">核心，频率</span>：cpu“脑细胞”数量，cpu的“智商”上限</li>
+                        <li><span class="font-medium">缓存</span>：cpu临时处理的数据存储，断电数据消失</li>
+                        <li><span class="font-medium">代数</span>：一定要选较新的cpu，很老的i9还不如最新的ultra3，AMD也一样。一定选最近5年发布的</li>
+                        <li><span class="font-medium">后缀</span>：intel后缀有k，f（k代表支持超频，f表示需要独立显卡）AMD有g x x3d（g表示可以不需要显卡x表示增强x3d为大缓存）</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 主板板块 -->
+        <section id="motherboard-section" class="bg-white rounded-xl shadow-sm overflow-hidden mb-8 section-fade">
+            <!-- 板块标题 -->
+            <div class="bg-gray-900 text-white p-6">
+                <h2 class="text-2xl font-bold flex items-center">
+                    <i class="fa fa-server mr-3"></i>电脑主板挑选指南
+                </h2>
+            </div>
+            
+            <!-- 板块内容 -->
+            <div class="p-6 md:p-8">
+                <div class="prose max-w-none text-gray-700">
+                    <p class="text-lg mb-6">电脑主板的挑选需考虑使用场景、便携性需求和性能要求，不同类型的主板适合不同的用户群体。</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">一、主板基础知识</h3>
+                    
+                    <div class="grid md:grid-cols-3 gap-6 my-6">
+                        <div class="bg-gray-50 p-5 rounded-lg border border-gray-100 shadow-sm">
+                            <h4 class="font-medium text-gray-800 mb-2">主板的意义</h4>
+                            <p class="mb-3">主板是集成电脑所有硬件的"房子"</p>
+                            <p class="text-sm text-gray-600">最大的用处为将交流电转化为直流防止硬件被过大的电流损伤</p>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-5 rounded-lg border border-gray-100 shadow-sm">
+                            <h4 class="font-medium text-gray-800 mb-2">主板等级与拓展性</h4>
+                            <p class="mb-3">拓展性是指主板的接口，拓展性好的主板拥有更多接口，可以接入更多外接硬件</p>
+                            <p class="text-sm text-gray-600">等级为了区分价格等级出了不同主板更好的主板会有更强的供电适合高级的cpu（千万先查一下主板供电能否跑满cpu）以及更好的拓展性</p>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-5 rounded-lg border border-gray-100 shadow-sm">
+                            <h4 class="font-medium text-gray-800 mb-2">主板尺寸</h4>
+                            <p class="mb-3">主板尺寸分为三种</p>
+                            <p class="mb-3">从小到大itx为17*17cm MATX24-25*23-26cm atx为大于30.5*24.4</p>
+                            <p class="text-sm text-gray-600">更大的主板的接口更多扩展性更强，按需选择，同型号等级供电一样只有拓展性区别</p>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-4">选购注意事项</h3>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                        <ul class="list-disc pl-6 space-y-3">
+                            <li>查询好你需要的尺寸</li>
+                            <li>查询好你需要的等级（因特尔z大于b大于h）（amdx大于b大于a）最高规格支持所有超频，b仅支持内存超频，a或h不支持超频</li>
+                            <li>查询主板代数对应的cpu</li>
+                            <li>查询好供电系数对应你的需求（如cpu需要6相供电则选择6+1+1相供电）超频供电要大于需求</li>
+                            <li>板u套装更划算</li>
+                            <li>选择品牌主板（华硕大于微星大于七彩虹大于铭瑄大于精粤大于尔英大于Intel官方大于华南大于其它）按需选择</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 内存存储 -->
+        <section id="memory-storage-section" class="bg-white rounded-xl shadow-sm overflow-hidden mb-8 section-fade">
+            <!-- 板块标题 -->
+            <div class="bg-gray-900 text-white p-6">
+                <h2 class="text-2xl font-bold flex items-center">
+                    <i class="fa fa-memory mr-3"></i>内存存储挑选指南
+                </h2>
+            </div>
+            
+            <!-- 板块内容 -->
+            <div class="p-6 md:p-8">
+                <div class="prose max-w-none text-gray-700">
+                    <p class="text-lg mb-6">内存是cpu和显卡在计算过程中临时产生的数据断电会消失，存储则是永久的数据但是速度慢</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">一、核心硬件选择详解</h3>
+                    
+                    <!-- 内存选择 -->
+                    <div class="mb-8 bg-gray-50 p-6 rounded-lg border border-gray-100">
+                        <h4 class="font-medium text-gray-800 text-lg mb-3">1. 内存选择</h4>
+                        <p class="mb-4">根据预算和用途选择：</p>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                <h5 class="font-medium text-gray-800 mb-2">内存类型</h5>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>DDR4适合办公、影音、游戏</li>
+                                    <li>DDR5适合游戏、设计、生产力</li>
+                                    <li class="text-red-500 font-medium">不推荐ddr4以下</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                <h5 class="font-medium text-gray-800 mb-2">频率与颗粒</h5>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li><span class="font-medium">频率</span>：频率高读写快尽量往主板支持最高频率选</li>
+                                    <li><span class="font-medium">颗粒</span>：内存的存储颗粒，尽量选择三星，海力士，镁光。其次选择长鑫等</li>
+                                    <li><span class="font-medium">容量</span>：这个不解释尽量32g以上，有条件64，96，128，256任君选择</li>
+                                    <li><span class="font-medium">马甲</span>：是否有散热马甲</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 存储选择 -->
+                    <div class="mb-8 bg-gray-50 p-6 rounded-lg border border-gray-100">
+                        <h4 class="font-medium text-gray-800 text-lg mb-3">2. 存储选择</h4>
+                        <p class="mb-4">存储是存储重要数据的地方尽量选择m2接口固态硬盘：</p>
+                        
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full border border-gray-200 spec-table">
+                                <thead>
+                                    <tr class="bg-gray-100">
+                                        <th class="py-3 px-4 border-b text-left font-semibold">等级</th>
+                                        <th class="py-3 px-4 border-b text-left font-semibold">推荐产品</th>
+                                        <th class="py-3 px-4 border-b text-left font-semibold">读写速度</th>
+                                        <th class="py-3 px-4 border-b text-left font-semibold">适用场景</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="py-3 px-4 border-b font-medium">入门级</td>
+                                        <td class="py-3 px-4 border-b">国产固态 pcie3.0</td>
+                                        <td class="py-3 px-4 border-b">3600mb（s）</td>
+                                        <td class="py-3 px-4 border-b">轻度游戏、办公、影音</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3 px-4 border-b font-medium">中端</td>
+                                        <td class="py-3 px-4 border-b">七彩虹，金白达pcie4.0</td>
+                                        <td class="py-3 px-4 border-b">6000mbps</td>
+                                        <td class="py-3 px-4 border-b">高画质网游、轻度设计</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3 px-4 border-b font-medium">旗舰</td>
+                                        <td class="py-3 px-4 border-b">三星固态pcie5.0</td>
+                                        <td class="py-3 px-4 border-b">9100mbps</td>
+                                        <td class="py-3 px-4 border-b">高画质游戏、专业设计</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- 内存与存储选择建议 -->
+                    <div class="mb-8 bg-gray-50 p-6 rounded-lg border border-gray-100">
+                        <h4 class="font-medium text-gray-800 text-lg mb-3">3. 内存与存储选择建议</h4>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                <h5 class="font-medium text-gray-800 mb-2">内存选择</h5>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li><span class="font-medium">容量</span>：办公8GB起步，游戏16GB起步，设计/渲染32GB起步</li>
+                                    <li><span class="font-medium">类型</span>：DDR4(性价比)或DDR5(高性能)，注意与主板匹配</li>
+                                    <li><span class="font-medium">频率</span>：DDR4 3200MHz或DDR5 5600MHz，频率越高性能越好</li>
+                                    <li><span class="font-medium">品牌</span>：金士顿、 Corsair、芝奇、威刚等一线品牌</li>
+                                    <li><span class="font-medium">通道</span>：尽量选择多通道（如16g内存优先两根8g其次4根4g最后单根16）尽量用两根 多根用双数，注意多根内存品牌大小频率都要相同否则可能不开机</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                <h5 class="font-medium text-gray-800 mb-2">存储选择</h5>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li><span class="font-medium">系统盘</span>：NVMe SSD 512GB起步，推荐1TB，速度快</li>
+                                    <li><span class="font-medium">从盘</span>：可搭配2TB-4TB机械硬盘，存储大量文件</li>
+                                    <li><span class="font-medium">接口</span>：优先选择NVMe PCIe 4.0，速度远快于SATA</li>
+                                    <li><span class="font-medium">品牌</span>：三星、西部数据、铠侠、致态等</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-4">注意事项</h3>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                        <ul class="list-disc pl-6 space-y-2">
+                            <li>确保所有硬件兼容，特别是内存代数和主板的接口必须匹配</li>
+                            <li>硬盘速率一定要尽量靠近主板</li>
+                            <li>尽量选1t以上</li>
+                            <li>新手建议找专业人士装机，避免因安装不当损坏硬件</li>
+                            <li>保留所有配件的包装盒和保修卡，方便后续售后</li>
+                            <li>系统建议预先安装需要的系统，确保驱动程序安装完整</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 显卡板块 -->
+        <section id="graphics-card-section" class="bg-white rounded-xl shadow-sm overflow-hidden mb-8 section-fade">
+            <!-- 板块标题 -->
+            <div class="bg-gray-900 text-white p-6">
+                <h2 class="text-2xl font-bold flex items-center">
+                    <i class="fa fa-desktop mr-3"></i>显示卡挑选指南
+                </h2>
+            </div>
+            
+            <!-- 板块内容 -->
+            <div class="p-6 md:p-8">
+                <div class="prose max-w-none text-gray-700">
+                    <p class="text-lg mb-6">显示卡是什么呢，众所周知我们可以把cpu比喻为一个聪明的学者，可是让它算1000个1+1这种没技术的活就凭它那几个核心根本算不过来，显卡就是专门干这种苦力活的它专门用几千个上万个小核心来计算屏幕上呈现的像素点</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">一、不同预算显卡推荐（游戏和日用显卡）</h3>
+                    
+                    <div class="space-y-8 my-6">
+                        <!-- 入门显卡 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">1. 入门显卡</h4>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">英伟达</p>
+                                    <p>推荐：rtx3050，rtx4060，rtx5050</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：无矿满足日常游戏</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：1000-2000</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">AMD</p>
+                                    <p>推荐：rx6500xt rx6600 rx7650gre</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：功耗低性价比高，矿少</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：1000-2000元</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 进阶级 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">2. 进阶级</h4>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">英伟达</p>
+                                    <p>推荐：rtx5060 rtx5060ti rtx4070</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：先进的技术，无矿高级的性能</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：2000-3500</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">AMD</p>
+                                    <p>推荐：7800xt 9060xt 9070丐版</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：性价比，高性能，大显存，大位宽（缺点帧不补光不追）</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：2000-3500</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 专业级 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">3. 专业级</h4>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">英伟达</p>
+                                    <p>推荐：rtx5070 rtx5070ti rtx4070tisuper rtx4080</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：高性能</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：4000-8000</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">AMD</p>
+                                    <p>推荐：9070xt</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：极致性能，极致显存，极致位宽，a卡顶尖</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：5500</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 旗舰级 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">4. 旗舰级</h4>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">英伟达</p>
+                                    <p>推荐：rtx5080 rtx5090d rtx5090 rtx4090d rtx4090 rtx4080super</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：要啥有啥缺点是贵功耗在400w以上建议配备1200w电源</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：7000-80000</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-4">二、CPU搭配建议</h3>
+                    
+                    <div class="overflow-x-auto my-6">
+                        <table class="min-w-full border border-gray-200 spec-table">
+                            <thead>
+                                <tr class="bg-gray-100">
+                                    <th class="py-3 px-4 border-b text-left font-semibold">使用场景</th>
+                                    <th class="py-3 px-4 border-b text-left font-semibold">推荐显卡加CPU</th>
+                                    <th class="py-3 px-4 border-b text-left font-semibold">特点</th>
+                                    <th class="py-3 px-4 border-b text-left font-semibold">参考价位</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">日常 影视</td>
+                                    <td class="py-3 px-4 border-b">3050或6500xt配13400f</td>
+                                    <td class="py-3 px-4 border-b">性价比好，一U走天下</td>
+                                    <td class="py-3 px-4 border-b">2000-2500元</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">1k电竞生产力</td>
+                                    <td class="py-3 px-4 border-b">rtx4060或rx7650gre配7500f</td>
+                                    <td class="py-3 px-4 border-b">网游无压力</td>
+                                    <td class="py-3 px-4 border-b">2000-3000元</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">2k爽玩</td>
+                                    <td class="py-3 px-4 border-b">5060（2倍生成） 5060ti 4070 5070 9060xt 9070配14600kf或9600x</td>
+                                    <td class="py-3 px-4 border-b">爽</td>
+                                    <td class="py-3 px-4 border-b">3000-5000</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">4k入门</td>
+                                    <td class="py-3 px-4 border-b">9070xt 5070ti配14700kf或7800x3d</td>
+                                    <td class="py-3 px-4 border-b">打游戏爽玩，生产力也还凑和</td>
+                                    <td class="py-3 px-4 border-b">7000-12000</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">4k秒杀</td>
+                                    <td class="py-3 px-4 border-b">4080super 5080 5090d 5090 5090dv2 4090 4090d 配9800x3d或9950x3d或14900kf </td>
+                                    <td class="py-3 px-4 border-b">4k秒杀</td>
+                                    <td class="py-3 px-4 border-b">10000-90000元</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-4">三、购买小贴士</h3>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                        <ul class="list-disc pl-6 space-y-2">
+                            <li>新手建议选择丐版芯片都一样只不过外观不一样而已，富哥随意</li>
+                            <li>n卡ti super为增强 oc为超频版 d dv2是削弱版</li>
+                            <li>视频直播创作者应关注视频分辨率、帧率、4k导出视频性能</li>
+                            <li>购买渠道优先选择官方旗舰店或授权经销商，确保正品和保修</li>
+                            <li>配件建议：显卡支架 pcie延长线</li>
+                            <li class="text-red-500 font-medium">不要买40系以下的显卡！！！！！！要买就买有购买证明原盒包装的</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-4">四、品牌/系列建议</h3>
+                    
+                    <div class="overflow-x-auto my-6">
+                        <table class="min-w-full border border-gray-200 spec-table">
+                            <thead>
+                                <tr class="bg-gray-100">
+                                    <th class="py-3 px-4 border-b text-left font-semibold">主流品牌</th>
+                                    <th class="py-3 px-4 border-b text-left font-semibold">系列</th>
+                                    <th class="py-3 px-4 border-b text-left font-semibold">定位</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">微星</td>
+                                    <td class="py-3 px-4 border-b">闪电 超龙 神龙 魔龙 万图师 硬件派 幻影师</td>
+                                    <td class="py-3 px-4 border-b">超旗舰 旗舰 次旗舰 中端 入门  （两坨屎）丐版 丐版</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">七彩虹</td>
+                                    <td class="py-3 px-4 border-b">九段 水神 火神 adoc ultra 战斧 橘猫</td>
+                                    <td class="py-3 px-4 border-b">超旗舰 水冷旗舰 旗舰 次旗舰 中端 入门 入门高颜值</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">华硕 </td>
+                                    <td class="py-3 px-4 border-b">夜神 猛禽 tuf 大师 巨齿鲨 天选 雪豹 </td>
+                                    <td class="py-3 px-4 border-b">旗舰 旗舰 中端 中端 甜品 专挣二次元 丐版（史）</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">技嘉</td>
+                                    <td class="py-3 px-4 border-b">水雕 钛金雕 超级雕 小雕 猎鹰 风魔</td>
+                                    <td class="py-3 px-4 border-b">旗舰  旗舰 次旗舰 中端 甜品 入门</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 电源散热机箱 -->
+        <section id="power-cooling-case-section" class="bg-white rounded-xl shadow-sm overflow-hidden mb-8 section-fade">
+            <!-- 板块标题 -->
+            <div class="bg-gray-900 text-white p-6">
+                <h2 class="text-2xl font-bold flex items-center">
+                    <i class="fa fa-cogs mr-3"></i>电源散热机箱挑选指南
+                </h2>
+            </div>
+            
+            <!-- 板块内容 -->
+            <div class="p-6 md:p-8">
+                <div class="prose max-w-none text-gray-700">
+                    <p class="text-lg mb-6">机箱设备的选择主要取决于审美习惯、主板类型和使用场景，外观和做工是主观感受，建议实际看实物后再做决定。</p>
+                    
+                    <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">一、机箱推荐（按价位）</h3>
+                    
+                    <div class="space-y-8 my-6">
+                        <!-- 机箱 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">1. 机箱</h4>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">ITX板型（价格低到高）</p>
+                                    <p>推荐：海景房（玻璃侧透）真箱牛牛z88 林顿g60 未知玩家幻翼 无光（没有侧透办公需求）tr100</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：便携</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：50-700元</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">MATX（低到高）</p>
+                                    <p>推荐：（海景房） 未知玩家x100 长城视界s5 未知玩家x100pro 爱国者星璨岚 动力火车幻翼数显版 乔思伯tk-1 骨伽mx600mini 机械大师大师c28 （无光）长城s28 动力火车p40 未知玩家p60 华硕pro art </p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：适合居家使用 无光适合编制人用配上5070装一台两万的内敛低调的主机</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：100-2000元</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">ATX（低到高）</p>
+                                    <p>推荐：海景房 影驰风刃 爱国者星璨岚atx 半岛铁盒应龙 tttower600 乔思伯bo400 华硕rog创世神（无光）华硕pro art </p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：适合居家使用 无光适合编制人用配上5090装一台十万的内敛低调的主机</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：300-6000元</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 散热 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">2. 散热系统</h4>
+                            <p class="mb-4">散热分为风冷和水冷。看CPU功耗低于200w选择风冷，同时看核心数量：6核以下四热管，6核心以上统一选择双塔6热管。记住风冷不贵一定要上好的，最顶尖的猫头鹰风冷就1000左右。水冷选择机箱支持的数字越大越好，选择水冷要选择大牌子，因为一旦漏液就会烧坏硬件，建议大于240（一定选择机箱支持的最大数字）</p>
+                            
+                            <h5 class="font-medium text-gray-800 mt-5 mb-3">风冷品牌</h5>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">家用装机</p>
+                                    <p>长城 九州风神 酷冷至尊 瓦尔基里</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：优秀的降噪效果解热效果强性价比</p>
+                                    <p class="mt-2 text-sm font-medium text-red-500">一定选择六热管！！！！！加个几百也要选</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">高端风冷</p>
+                                    <p>推荐：瓦尔基里 猫头鹰</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：出色的解热和降噪 适合政企公企解热接近360</p>
+                                    <p class="mt-2 text-sm font-medium">1000左右解热效果不会差</p>
+                                </div>
+                            </div>
+                            
+                            <h5 class="font-medium text-gray-800 mt-5 mb-3">水冷品牌</h5>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">日用</p>
+                                    <p>推荐：瓦尔基里 利民 爱国者 大水牛</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：顶级降噪 强力解热</p>
+                                    <p class="mt-2 text-sm font-medium">按机箱支持的最大数字来</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">旗舰</p>
+                                    <p>推荐：华硕大师 rog龙神 瓦尔基里 服务器级水冷</p>
+                                    <p class="mt-2 text-sm text-gray-600">特点：有钱任性一个水冷散热器顶我三分之一电脑了</p>
+                                    <p class="mt-2 text-sm font-medium">不用说无脑选就是一个散热器几千</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 电源 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                            <h4 class="font-medium text-gray-800 text-lg mb-3">3. 电源</h4>
+                            <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm mb-4">
+                                <p class="mb-3">电源选择功率为：CPU峰值功耗+显卡峰值功耗+250w，如果是水冷再加200w。例如：200+200+250+200=850W。一定要选大电源，同时选好尺寸。</p>
+                                <p>电源的国际认证是80plus，一定要选金牌以上的认证。</p>
+                            </div>
+                            
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">入门级（500-750W）</p>
+                                    <p>推荐：航嘉 JUMPER 长城 HOPE 鑫谷 战斧</p>
+                                    <p class="mt-2 text-sm text-gray-600">适合：核显平台、入门显卡</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：200-400元</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">主流级（750-1000W）</p>
+                                    <p>推荐：海韵 -focus 振华 冰山金蝶 酷冷至尊 GX</p>
+                                    <p class="mt-2 text-sm text-gray-600">适合：中端显卡、小超频</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：400-800元</p>
+                                </div>
+                                
+                                <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                                    <p class="font-medium mb-2">旗舰级（1000W+）</p>
+                                    <p>推荐：华硕 ROG 雷神 海韵 钛金 振华 LEADEX</p>
+                                    <p class="mt-2 text-sm text-gray-600">适合：旗舰显卡、极限超频、水冷系统</p>
+                                    <p class="mt-2 text-sm font-medium">参考价：800-3000元</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+                        <div class="mt-4 p-4 bg-blue-50 rounded border border-blue-100">
+                            <p class="text-blue-800"><i class="fa fa-info-circle mr-2"></i><span class="font-medium">适合场景：</span>4K超高画质游戏、专业视频制作、3D渲染、AI训练、多任务处理</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- 页脚 -->
+    <footer class="mt-16 text-center text-gray-500 text-sm py-8 bg-white">
+        <div class="container mx-auto px-4">
+            <p>电脑硬件挑选指南</p>
+            <p class="mt-2">注：文中产品价格仅供参考，实际价格请以市场售价为准</p>
+            <p class="mt-4">更新日期：2025年</p>
+        </div>
+    </footer>
+    
+    <!-- 交互效果 -->
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // 滚动时导航高亮
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 300)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('bg-gray-900', 'text-white');
+                link.classList.add('bg-gray-100', 'text-gray-800');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.remove('bg-gray-100', 'text-gray-800');
+                    link.classList.add('bg-gray-900', 'text-white');
+                }
+            });
+        });
+        
+        // 导航栏滚动时效果
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('header');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-md', 'bg-white/95', 'backdrop-blur-sm');
+                nav.classList.remove('bg-white');
+            } else {
+                nav.classList.remove('shadow-md', 'bg-white/95', 'backdrop-blur-sm');
+                nav.classList.add('bg-white');
+            }
+        });
+
+        // 页面加载时的渐入效果
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('section');
+            sections.forEach((section, index) => {
+                setTimeout(() => {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }, 100 * index);
+            });
+        });
+    </script>
+</body>
+</html>
